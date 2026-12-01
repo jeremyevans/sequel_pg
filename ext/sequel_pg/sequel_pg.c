@@ -1,4 +1,4 @@
-#define SEQUEL_PG_VERSION_INTEGER 12000
+#define SEQUEL_PG_VERSION_INTEGER 12100
 
 #include <string.h>
 #include <stdio.h>

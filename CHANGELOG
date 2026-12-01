@@ -1,3 +1,7 @@
+=== 1.21.0 (2026-12-01)
+
+* Use the proleptic gregorian calendar for Date and DateTime (JonathanTron) (#69)
+
 === 1.20.0 (2026-09-06)
 
 * Skip query canceling on Ruby < 2.4 (jeremyevans)
